@@ -35,7 +35,6 @@ const Login = ({ isDarkMode }) => {
     
     
 
-    console.log(user);
     
  
     try {
