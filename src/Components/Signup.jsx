@@ -33,7 +33,6 @@ const Signup = ({ isDarkMode }) => {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    console.log(user);
     alert("User Registered Successfully");
     setIsLoading(true);
     setTimeout(() => {
